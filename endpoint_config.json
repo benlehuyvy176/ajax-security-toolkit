@@ -1,0 +1,89 @@
+{
+  "endpoints": [
+    {
+      "endpoint": "/api/search",
+      "method": "POST",
+      "params": {
+        "query": "test",
+        "type": "all",
+        "limit": "10"
+      }
+    },
+    {
+      "endpoint": "/api/user/profile",
+      "method": "POST", 
+      "params": {
+        "name": "test",
+        "email": "test@example.com",
+        "bio": "Test biography"
+      }
+    },
+    {
+      "endpoint": "/api/comment",
+      "method": "POST",
+      "params": {
+        "content": "test comment",
+        "postId": "1",
+        "parentId": "0"
+      }
+    },
+    {
+      "endpoint": "/api/login",
+      "method": "POST",
+      "params": {
+        "username": "testuser",
+        "password": "testpass"
+      }
+    },
+    {
+      "endpoint": "/api/upload",
+      "method": "POST",
+      "params": {
+        "filename": "test.txt",
+        "content": "test content"
+      }
+    },
+    {
+      "endpoint": "/api/admin/users",
+      "method": "GET",
+      "params": {
+        "page": "1",
+        "limit": "50"
+      }
+    },
+    {
+      "endpoint": "/api/transfer",
+      "method": "POST",
+      "params": {
+        "amount": "100",
+        "to_account": "123456789",
+        "memo": "test transfer"
+      }
+    },
+    {
+      "endpoint": "/api/product/review",
+      "method": "POST",
+      "params": {
+        "productId": "1",
+        "rating": "5",
+        "review": "Great product!"
+      }
+    },
+    {
+      "endpoint": "/api/password/reset",
+      "method": "POST",
+      "params": {
+        "email": "user@example.com",
+        "token": "reset123"
+      }
+    },
+    {
+      "endpoint": "/api/file/delete",
+      "method": "POST",
+      "params": {
+        "fileId": "123",
+        "confirm": "true"
+      }
+    }
+  ]
+}
